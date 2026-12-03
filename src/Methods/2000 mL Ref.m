@@ -3,7 +3,7 @@
 {
     "name":        "flush",
     "valves":      [0, 0, 0, 0, 0],
-    "sample":      64,
+    "sample":      100,
     "pump":        1,
     "condition":   "time",
     "value":       0.5},

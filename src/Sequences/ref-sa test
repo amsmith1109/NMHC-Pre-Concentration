@@ -1,6 +1,20 @@
-[{"Repitition":, 2
+[
+{
+"Method":      "2000 mL Ref",
+"Stream":      15,
+"Repetition":  3,
+"Sample Name": "Breathing Air",
+"Description": "",
+"time":        50,
+"on_error":    "continue"
 },
 {
-"Repitition":, 2
+"Method":      "blank.m",
+"Stream":      15,
+"Sample Name": "H2",
+"Repetition":  3,
+"time":        50,
+"Description": "",
+"on_error":    "continue"
 }
 ]

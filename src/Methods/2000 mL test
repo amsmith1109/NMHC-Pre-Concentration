@@ -7,10 +7,6 @@
     "condition":   "temp",
     "value":       "<",
     "timeout":     20},
-<<<<<<< Updated upstream
-"check battery",
-=======
->>>>>>> Stashed changes
 {
     "name":        "flush",
     "valves":      [0, 0, 1, 0, 0],
